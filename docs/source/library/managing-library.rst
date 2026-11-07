@@ -67,8 +67,6 @@ The **Scanning** group on **Library > General** provides three related options:
 
 Monitoring reduces the need for manual scans, but a manual scan remains useful
 after large file operations or changes made while fooyin was not running.
-See :doc:`../files/file-operations` for moving library files from within
-fooyin.
 
 Restricting File Types
 ----------------------
